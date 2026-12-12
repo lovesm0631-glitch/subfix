@@ -8,7 +8,7 @@ import path from 'node:path';
 const root = path.join(path.dirname(new URL(import.meta.url).pathname), '..');
 const dist = path.join(root, 'dist');
 const sitemapPath = path.join(dist, 'sitemap.xml');
-const DOMAIN = 'https://subfix.vercel.app';
+const DOMAIN = 'https://subfix-kr.vercel.app';
 
 function pages() {
   const out = [];
@@ -60,9 +60,9 @@ test('every page has one h1, a title, description, canonical and lang', (t) => {
     assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `${rel} must have exactly one h1`);
     assert.match(html, /<title>[^<]{10,}<\/title>/, `${rel} title`);
     assert.match(html, /<meta name="description" content="[^"]{40,}"/, `${rel} description`);
-    assert.match(html, /<link rel="canonical" href="https:\/\/subfix\.vercel\.app[^"]*"/, `${rel} canonical`);
+    assert.match(html, /<link rel="canonical" href="https:\/\/subfix-kr\.vercel\.app[^"]*"/, `${rel} canonical`);
     assert.match(html, /<html lang="(ko|en)">/, `${rel} lang`);
-    assert.match(html, /<meta property="og:image" content="https:\/\/subfix\.vercel\.app\/og\.png">/, `${rel} og image`);
+    assert.match(html, /<meta property="og:image" content="https:\/\/subfix-kr\.vercel\.app\/og\.png">/, `${rel} og image`);
   }
 });
 

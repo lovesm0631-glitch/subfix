@@ -6,7 +6,7 @@
 **Fix overlapping, reversed and badly wrapped SRT/VTT subtitles in your browser.** Shift sync
 by milliseconds, convert between SRT, VTT and TXT, and download — no login, nothing uploaded.
 
-[![SubFix landing](screenshots/landing-ko.png)](https://subfix.vercel.app)
+[![SubFix landing](screenshots/landing-ko.png)](https://subfix-kr.vercel.app)
 
 ---
 

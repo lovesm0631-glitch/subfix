@@ -6,7 +6,7 @@
 export const SITE = {
   brand: 'SubFix',
   brandKo: '자막클린',
-  domain: 'https://subfix.vercel.app',
+  domain: 'https://subfix-kr.vercel.app',
   gumroad: 'https://hongsam0.gumroad.com/l/subfix-pro',
   price: '$9',
 };

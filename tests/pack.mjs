@@ -48,8 +48,8 @@ Open index.html in a browser. No install, no server, no login.
 
 - 무료 기능(앞 30큐 보정·SRT/VTT/TXT 변환)은 인터넷 없이 그대로 동작합니다.
   Free features (first 30 cues, SRT/VTT/TXT conversion) work without internet.
-- Pro 활성화는 https://subfix.vercel.app 에서 해 주세요. 라이선스 확인에는 인터넷이 필요합니다.
-  Activate Pro at https://subfix.vercel.app — the license check needs internet.
+- Pro 활성화는 https://subfix-kr.vercel.app 에서 해 주세요. 라이선스 확인에는 인터넷이 필요합니다.
+  Activate Pro at https://subfix-kr.vercel.app — the license check needs internet.
 - 예시-자막.srt 를 끌어다 놓으면 겹침·역전·긴 줄이 들어간 샘플을 바로 볼 수 있습니다.
   Drop 예시-자막.srt in to try a file with overlaps, a reversal and long lines.
 - 원본 파일은 수정되지 않습니다. 결과는 새 파일로 내려받습니다.
