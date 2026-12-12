@@ -1,0 +1,54 @@
+SubFix Pro — 시작 안내 / Getting started
+================================
+
+구매해 주셔서 감사합니다. 이 파일은 SubFix Pro 라이선스를 켜는 방법입니다.
+Thank you for buying SubFix Pro. This file explains how to switch Pro on.
+
+1) 라이선스 키 / Your license key
+   - Gumroad 영수증 메일과 구매 완료 페이지에 키가 표시됩니다.
+     The key is on your Gumroad receipt e-mail and on the purchase page.
+   - 형식 / Format: XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX
+
+2) Pro 켜기 / Turn Pro on
+   - https://subfix.vercel.app (한국어) / https://subfix.vercel.app/en (English)
+   - 오른쪽 위 "Pro" 배지를 누르거나 /pro 페이지에서 "라이선스 키 입력"을 누릅니다.
+     Click the "Pro" badge at the top right, or open /pro and press "Enter license key".
+   - 키를 붙여넣고 "Pro 활성화"를 누르면 그 브라우저에서 30큐 제한이 사라집니다.
+     Paste the key and confirm — the 30-cue limit is gone in that browser.
+   - 같은 키를 쓰는 브라우저·PC마다 각각 한 번씩 켤 수 있습니다(1인 평생 라이선스).
+     The same key activates once per browser or PC (personal lifetime license).
+
+3) Pro에서 열리는 것 / What Pro adds
+   - 30큐 제한 없이 전체 자막 보정
+     Every cue repaired, no 30-cue limit
+   - 30큐를 넘는 긴 자막 전체 변환 (SRT · VTT · TXT)
+     Whole-file conversion for long subtitles (SRT / VTT / TXT)
+   - 전체 파일 내려받기
+     Download the complete file
+
+4) 빠른 사용 순서 / Quick start
+   - SRT나 VTT 자막(또는 타임코드 없는 TXT 대본)을 준비합니다.
+     Have an SRT or VTT file ready (a TXT script works too).
+   - 파일을 페이지에 끌어다 놓으면 겹침·역전·긴 줄·빈 큐를 자동으로 고칩니다.
+     Drop it in — overlaps, reversed times, long lines and empty cues are repaired.
+   - 싱크가 밀렸다면 "싱크 밀기"에 +500 같은 값을 넣고 적용합니다.
+     If the sync is off, set the shift (for example +500) and apply.
+   - SRT · VTT · TXT 중 원하는 형식으로 받습니다. 원본 파일은 바뀌지 않습니다.
+     Download as SRT, VTT or TXT. Your original file is untouched.
+   - 먼저 결과를 보고 싶으면 "예시 자막으로 1초 체험"을 누르세요.
+     Press "Try a sample subtitle" to see the result first.
+
+5) 오프라인 팩 / Offline pack
+   - 이 ZIP의 index.html을 열면 인터넷 없이도 무료 기능(앞 30큐 보정·다운로드)을 쓸 수 있습니다.
+     Open index.html from this ZIP to use the free features (first 30 cues) without internet.
+   - Pro 활성화만은 위 사이트에서 해 주세요. 키 확인은 Gumroad 서버가 필요합니다.
+     Pro activation needs the hosted site, because the key is checked with Gumroad.
+
+6) 문의 / Support
+   - Gumroad 구매 영수증의 "Contact"로 회신 주시면 확인 후 답변드립니다.
+     Reply through "Contact" on your Gumroad receipt and we will get back to you.
+   - 환불·차지백된 구매는 라이선스 확인에서 자동으로 거절됩니다.
+     Refunded or charged-back purchases are rejected automatically.
+
+SubFix · 자막클린 — 파일은 브라우저 안에서만 처리됩니다.
+Files are processed in your browser only.
