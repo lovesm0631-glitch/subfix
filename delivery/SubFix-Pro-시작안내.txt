@@ -10,7 +10,7 @@ Thank you for buying SubFix Pro. This file explains how to switch Pro on.
    - 형식 / Format: XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX
 
 2) Pro 켜기 / Turn Pro on
-   - https://subfix.vercel.app (한국어) / https://subfix.vercel.app/en (English)
+   - https://subfix-kr.vercel.app (한국어) / https://subfix-kr.vercel.app/en (English)
    - 오른쪽 위 "Pro" 배지를 누르거나 /pro 페이지에서 "라이선스 키 입력"을 누릅니다.
      Click the "Pro" badge at the top right, or open /pro and press "Enter license key".
    - 키를 붙여넣고 "Pro 활성화"를 누르면 그 브라우저에서 30큐 제한이 사라집니다.
