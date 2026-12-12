@@ -91,7 +91,7 @@ test('assets, robots, sitemap and og image exist and are versioned', (t) => {
   assert.match(html, /\/assets\/styles\.css\?v=[0-9a-f]{10}/);
   assert.match(html, /\/assets\/app\.js\?v=[0-9a-f]{10}/);
   const robots = fs.readFileSync(path.join(dist, 'robots.txt'), 'utf8');
-  assert.match(robots, /Sitemap: https:\/\/subfix\.vercel\.app\/sitemap\.xml/);
+  assert.match(robots, /Sitemap: https:\/\/subfix-kr\.vercel\.app\/sitemap\.xml/);
 });
 
 test('the Pro page states the price and links to Gumroad', (t) => {
